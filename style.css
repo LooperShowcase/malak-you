@@ -1,0 +1,104 @@
+
+/* General page style */
+body {
+    background: linear-gradient(135deg, #000000, #241010, #000000);
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    color: white;
+}
+
+/* Main title */
+h1 {
+    color: rgb(212, 32, 32);
+    text-align: center;
+    font-size: 42px;
+    text-shadow: 0 0 15px red;
+    letter-spacing: 2px;
+}
+
+/* Secondary title */
+h2 {
+    color: aliceblue;
+    font-size: 28px;
+    border-left: 5px solid red;
+    padding-left: 12px;
+}
+
+/* Paragraphs */
+p {
+    color: rgb(255, 180, 180);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Horizontal line */
+hr {
+    border: 1px solid #d42020;
+    box-shadow: 0 0 10px red;
+}
+
+/* Pinterest logo */
+img {
+    display: block;
+    margin: 25px auto;
+    width: 150px;
+    transition: transform 0.4s;
+}
+
+img:hover {
+    transform: scale(1.15) rotate(5deg);
+}
+
+/* Video */
+iframe {
+    display: block;
+    margin: 30px auto;
+    max-width: 100%;
+    border: 3px solid #d42020;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(212, 32, 32, 0.5);
+}
+
+/* Information section */
+.pinterest {
+    background: linear-gradient(145deg, #292020, #111111);
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 20px;
+    border: 1px solid #d42020;
+    box-shadow: 0 5px 25px rgba(212, 32, 32, 0.25);
+    transition: transform 0.3s;
+}
+
+.pinterest:hover {
+    transform: translateY(-5px);
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  border: 1px solid #e7e7e7;
+  background-color: #f3f3f3;
+}
+
+ul li a {
+  display: block;
+  color: #666666;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #dddddd;
+}
+
+ul li a.active {
+  background-color: #04AA6D;
+}
